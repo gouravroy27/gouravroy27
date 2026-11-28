@@ -1,11 +1,60 @@
-<svg width="100%" viewBox="0 0 900 80" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" viewBox="0 0 900 110" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="bgFoot" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="50%" stop-color="#0C4A6E"/>
-      <stop offset="100%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#0C243E"/>
+    </linearGradient>
+    <linearGradient id="slashGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#E0F2FE" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <path d="M0,30 C200,70 400,0 620,40 C760,65 840,25 900,35 L900,80 L0,80 Z" fill="url(#footGrad)" fill-opacity="0.4"/>
-  <path d="M0,48 C240,15 480,75 720,40 C820,25 870,50 900,45 L900,80 L0,80 Z" fill="url(#footGrad)" fill-opacity="0.75"/>
+
+  <style>
+    .mono {
+      font-family: "Fira Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      fill: #7DD3FC;
+      letter-spacing: 1.5px;
+    }
+    .quote {
+      font-family: "Fira Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      fill: #E5E7EB;
+      letter-spacing: 0.4px;
+    }
+    .pulse {
+      animation: pulseAnim 2s ease-in-out infinite;
+    }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <!-- Rounded Container -->
+  <rect x="1" y="1" width="898" height="108" rx="14" fill="url(#bgFoot)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Subtle Twin-Katana Crossed Accent Lines (Left & Right) -->
+  <g stroke="#38BDF8" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round">
+    <line x1="36" y1="80" x2="88" y2="28"/>
+    <line x1="36" y1="28" x2="88" y2="80"/>
+    <line x1="812" y1="80" x2="864" y2="28"/>
+    <line x1="812" y1="28" x2="864" y2="80"/>
+  </g>
+
+  <!-- Blade Slash Divider -->
+  <rect x="120" y="54" width="660" height="2" fill="url(#slashGrad)"/>
+
+  <!-- Top Terminal Line -->
+  <circle cx="230" cy="34" r="4" fill="#38BDF8" class="pulse"/>
+  <text x="458" y="38" text-anchor="middle" class="mono">EOF // @gouravroy27 — LINUX INTERNALS • SOCKS5 • ZERO-DEP CLI</text>
+
+  <!-- Bottom Sign-off -->
+  <text x="450" y="82" text-anchor="middle" class="quote">"Zero external dependencies. Sub-millisecond overhead. Built for the kernel."</text>
 </svg>
