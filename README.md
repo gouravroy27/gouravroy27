@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:2563EB&height=210&section=header&text=Gourav%20Roy&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=Software%20%26%20Systems%20Engineer%20%E2%80%A2%20Linux%20Internals%20%26%20Networking&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Gourav Roy — Software & Systems Engineer" />
 
 <!-- Animated Typing Tagline -->
 <a href="https://github.com/gouravroy27">
@@ -145,5 +145,5 @@
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:2563EB&height=110&section=footer&animation=fadeIn" width="100%" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer" />
 </div>
