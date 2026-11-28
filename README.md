@@ -1,27 +1,27 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="./assets/header.svg" width="100%" alt="Gourav Roy — Software & Systems Engineer" />
+<img src="./assets/header.png" width="100%" alt="Gourav Roy — Software & Systems Engineer" />
 
 <!-- Animated Typing Tagline -->
 <a href="https://github.com/gouravroy27">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=60A5FA&center=true&vCenter=true&width=760&height=48&lines=RFC+1928+SOCKS5+Proxy+Daemons+%26+Sub-Millisecond+TCP+Relays;Zero-Dependency+Linux+Kernel+CLI+Monitors+(%3C+1ms+overhead);POSIX+Sockets+%E2%80%A2+Channel+Synchronization+%E2%80%A2+iptables+Killswitch;Upstream+Open-Source+Contributor+%E2%80%A2+@DEMONCODEX" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Mono&weight=600&size=19&duration=3200&pause=1000&color=EF4444&center=true&vCenter=true&width=760&height=48&lines=RFC+1928+SOCKS5+Proxy+Daemons+%26+Sub-Millisecond+TCP+Relays;Zero-Dependency+Linux+Kernel+CLI+Monitors+(%3C+1ms+overhead);POSIX+Sockets+%E2%80%A2+Channel+Synchronization+%E2%80%A2+iptables+Killswitch;Upstream+Open-Source+Contributor+%E2%80%A2+@DEMONCODEX" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- Primary Action Bar -->
 <p align="center">
-  <a href="https://gouravroy27.github.io"><img src="https://img.shields.io/badge/Portfolio-gouravroy27.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/DEMONCODEX"><img src="https://img.shields.io/badge/Upstream_Profile-@DEMONCODEX-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="DEMONCODEX" /></a>
-  <a href="mailto:gouravroy27062005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://gouravroy27.github.io"><img src="https://img.shields.io/badge/Portfolio-gouravroy27.github.io-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/DEMONCODEX"><img src="https://img.shields.io/badge/Upstream_Profile-@DEMONCODEX-161B22?style=for-the-badge&logo=github&logoColor=white" alt="DEMONCODEX" /></a>
+  <a href="mailto:gouravroy27062005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-991B1B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <!-- Live Profile Metrics -->
 <p align="center">
-  <img src="https://img.shields.io/github/followers/gouravroy27?style=flat-square&color=2563EB&label=Followers&logo=github&logoColor=white" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/gouravroy27?style=flat-square&color=1D4ED8&label=Stars&logo=github&logoColor=white" alt="Stars" />
-  <img src="https://komarev.com/ghpvc/?username=gouravroy27&style=flat-square&color=1E40AF&label=Profile+Views" alt="Views" />
+  <img src="https://img.shields.io/github/followers/gouravroy27?style=flat-square&color=DC2626&label=Followers&logo=github&logoColor=white" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/gouravroy27?style=flat-square&color=B91C1C&label=Stars&logo=github&logoColor=white" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=gouravroy27&style=flat-square&color=991B1B&label=Profile+Views" alt="Views" />
 </p>
 
 </div>
@@ -40,28 +40,28 @@
 
 <div align="center">
   <a href="https://github.com/gouravroy27/proxy-rotator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=proxy-rotator&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=60A5FA&icon_color=2563EB&text_color=C9D1D9" width="48%" alt="proxy-rotator" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=proxy-rotator&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="proxy-rotator" />
   </a>
   <a href="https://github.com/gouravroy27/Server-Stats">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=Server-Stats&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=60A5FA&icon_color=2563EB&text_color=C9D1D9" width="48%" alt="Server-Stats" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=Server-Stats&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="Server-Stats" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/gouravroy27/powercontext">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=powercontext&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=60A5FA&icon_color=2563EB&text_color=C9D1D9" width="48%" alt="powercontext" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=powercontext&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="powercontext" />
   </a>
   <a href="https://github.com/gouravroy27/mirage">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=mirage&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=60A5FA&icon_color=2563EB&text_color=C9D1D9" width="48%" alt="mirage" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=mirage&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="mirage" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/gouravroy27/gouravroy27.github.io">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=gouravroy27.github.io&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=60A5FA&icon_color=2563EB&text_color=C9D1D9" width="48%" alt="Portfolio" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=gouravroy27.github.io&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="Portfolio" />
   </a>
   <a href="https://github.com/gouravroy27/DSA">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=DSA&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=60A5FA&icon_color=2563EB&text_color=C9D1D9" width="48%" alt="DSA" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gouravroy27&repo=DSA&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="DSA" />
   </a>
 </div>
 
@@ -130,16 +130,16 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gouravroy27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=60A5FA&icon_color=2563EB&text_color=C9D1D9&ring_color=2563EB&include_all_commits=true&count_private=true" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gouravroy27&theme=tokyonight&hide_border=true&background=161B22&ring=2563EB&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" width="49%" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gouravroy27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9&ring_color=EF4444&include_all_commits=true&count_private=true" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gouravroy27&theme=tokyonight&hide_border=true&background=161B22&ring=EF4444&fire=F87171&currStreakLabel=F87171&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" width="49%" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gouravroy27&layout=compact&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=60A5FA&text_color=C9D1D9&langs_count=8&hide=html,css" width="52%" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gouravroy27&layout=compact&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&text_color=C9D1D9&langs_count=8&hide=html,css" width="52%" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gouravroy27&bg_color=161B22&color=60A5FA&line=2563EB&point=FFFFFF&area=true&area_color=1E3A8A&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gouravroy27&bg_color=161B22&color=F87171&line=DC2626&point=FFFFFF&area=true&area_color=7F1D1D&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="Activity Graph" />
 </div>
 
 ---

@@ -2,8 +2,8 @@
   <defs>
     <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="50%" stop-color="#1E3A8A"/>
-      <stop offset="100%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
     </linearGradient>
   </defs>
   <path d="M0,30 C200,70 400,0 620,40 C760,65 840,25 900,35 L900,80 L0,80 Z" fill="url(#footGrad)" fill-opacity="0.4"/>
