@@ -60,6 +60,15 @@
   <a href="https://github.com/gouravroy27/gouravroy27.github.io">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gouravroy27&repo=gouravroy27.github.io&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=7DD3FC&icon_color=38BDF8&text_color=C9D1D9" width="48%" alt="Portfolio" />
   </a>
+  <a href="https://github.com/gouravroy27/hyprland-dotfiles">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gouravroy27&repo=hyprland-dotfiles&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=7DD3FC&icon_color=38BDF8&text_color=C9D1D9" width="48%" alt="hyprland-dotfiles" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/gouravroy27/cognirepo">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gouravroy27&repo=cognirepo&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=7DD3FC&icon_color=38BDF8&text_color=C9D1D9" width="48%" alt="cognirepo" />
+  </a>
   <a href="https://github.com/gouravroy27/DSA">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gouravroy27&repo=DSA&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=7DD3FC&icon_color=38BDF8&text_color=C9D1D9" width="48%" alt="DSA" />
   </a>
